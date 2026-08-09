@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+.idea/
+.vscode/
+
+/Task1/task1/logs/
+/Task1/task1/trained_model/
+/Task1/task1/output*/
+/Task2/task2/out/
+/Task2/task2/probabilities/
+/Task2/task2/Task2/
+/Task3/task3/submission/
